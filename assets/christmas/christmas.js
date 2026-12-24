@@ -136,7 +136,7 @@
     add(frame, "beforeend", snowOnPicture(693, 137, 440, 11) + snowOnPicture(16, 472, 440, 23) + snowOnPicture(571, 798, 440, 47));
     var ready = function () { frame.classList.add("xm-ready"); };
     // decode() resolves once the picture can be painted, so the snow never shows without its cards
-    if (img.decode) img.decode().then(ready, function () { if (img.complete && img.naturalWidth) ready(); else img.addEventListener("load", ready); }); else img.addEventListener("load", ready);
+    if (img.complete && img.naturalWidth) ready(); else img.addEventListener("load", ready);
   }
 
   document.querySelectorAll(".featureSectionCard").forEach(function (c, i) {
