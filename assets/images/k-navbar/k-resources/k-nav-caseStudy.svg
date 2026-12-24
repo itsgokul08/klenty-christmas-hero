@@ -1,0 +1,27 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 842">
+<g id="Group 211393">
+<rect id="Rectangle 4908" x="3" y="3" width="34.9998" height="35" rx="6.99998" fill="#7352D8"/>
+</g>
+<g id="Group 211431">
+<g id="Group 211430">
+<rect id="Rectangle 4922" x="11.4443" y="9.5" width="15.5278" height="21.5" rx="2.5" fill="url(#paint0_linear_9519_9413)"/>
+</g>
+<path id="Vector 1022" d="M14.3105 13.3223H22.9105" stroke="#7352D8" stroke-linecap="round"/>
+<path id="Vector 1023" d="M14.3105 17.1445H18.1328" stroke="#7352D8" stroke-linecap="round"/>
+<circle id="Ellipse 1660" cx="23.3889" cy="22.6389" r="4.77778" fill="url(#paint1_linear_9519_9413)" stroke="white" stroke-width="1.875"/>
+<path id="Vector 1021" d="M27.8561 25.3383L26.9722 24.4545L25.2044 26.2222L26.0883 27.1061L27.8561 25.3383ZM29.6716 30.6894C30.1598 31.1776 30.9512 31.1776 31.4394 30.6894C31.9275 30.2013 31.9275 29.4098 31.4394 28.9217L29.6716 30.6894ZM26.0883 27.1061L29.6716 30.6894L31.4394 28.9217L27.8561 25.3383L26.0883 27.1061Z" fill="white"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_9519_9413" x1="19.2082" y1="9.5" x2="29.5282" y2="30.7006" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.74179" stop-color="white" stop-opacity="0.483377"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_9519_9413" x1="27.2111" y1="22.6389" x2="21.4778" y2="30.7611" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

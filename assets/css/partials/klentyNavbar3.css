@@ -1,0 +1,1108 @@
+/* product  */
+.productContentWrap {
+  padding: 2.5rem 20px 3.75rem;
+  background-color: #fff;
+  box-shadow: 0px 4px 32px 0px rgba(0, 0, 0, 0.04) inset;
+  overflow-y: auto;
+  max-height: calc(85vh);
+}
+
+.productContent {
+  max-width: 1264px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.productContentCardList {
+  min-width: 250px;
+  max-width: 283px;
+  width: 100%;
+  flex-shrink: 0;
+  gap: 1.25rem;
+}
+
+.productContentCard {
+  padding: 1.25rem;
+  border-radius: 4px;
+  border: 1px solid #EBE8F3;
+  background: #FCFBFF;
+  cursor: pointer;
+}
+
+.productContentCard.active {
+  border: 1px solid #D6D1EB;
+  background: #EDE8FF;
+}
+
+.productContentCardHeadWrap {
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.productContentCardIcon {
+  width: 2.125rem;
+  height: auto;
+  opacity: 0.8;
+}
+
+.productContentCard.active .productContentCardIcon {
+  opacity: 1;
+}
+
+.productContentCardHeadIcon {
+  width: 0.75rem;
+  height: auto;
+  opacity: 0;
+  transform: translateX(-0.75rem);
+  transition: all 0.2s ease-in-out;
+}
+
+.productContentCard:hover .productContentCardHeadIcon, .productContentCard.active .productContentCardHeadIcon {
+  opacity: 1;
+  transform: translateX(0rem);
+}
+
+.productContentCardHeading {
+  color: #0D144A;
+  font-weight: 600;
+  margin-bottom: 2px;
+  opacity: 0.8;
+}
+
+.productContentCard.active .productContentCardHeading {
+  opacity: 1;
+}
+
+.productContentCardDesc {
+  color: #3D3C7D;
+  font-size: 0.875rem;
+  line-height: 1.125rem;
+  margin-bottom: 0px;
+}
+
+.productContentCard.active .productContentCardDesc {
+  opacity: 1;
+}
+
+.productContentPointListWrap {
+  flex: 1;
+  min-width: 0;
+  padding: 0px 2.75rem 0px;
+}
+
+.productContentPointListHeading {
+  color: #B0AFCC;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #E8E8F4;
+  margin-bottom: 2rem;
+}
+
+.productContentPointList {
+  gap: 2.125rem 2.625rem;
+}
+
+.productContentPoint {
+  width: calc(50% - (2.625rem / 2));
+  gap: 0.75rem;
+}
+
+.productContentPointIcon {
+  width: 1.75rem;
+  height: auto;
+}
+
+.productContentPointHeadWrap {
+  gap: 0.5rem;
+}
+
+.productContentPointHeading {
+  color: #0E0D59;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.productContentPoint:hover .productContentPointHeading {
+  font-weight: 600;
+}
+
+.productContentPointHeading span {
+  padding: 1px 4px;
+  border-radius: 28px;
+  border: 0.824px solid #32996F;
+  background: #1AA36B;
+  color: #FFF;
+  font-size: 0.5rem;
+  font-weight: 600;
+  margin-left: 0.625rem;
+}
+
+.productContentPointHeadIcon {
+  width: 0.75rem;
+  height: auto;
+  opacity: 0;
+  transform: translateX(-0.75rem);
+  transition: all 0.2s ease-in-out;
+}
+
+.productContentPoint:hover .productContentPointHeadIcon {
+  opacity: 1;
+  transform: translateX(0rem);
+}
+
+.productContentPointDesc {
+  color: #3D3C7D;
+  font-size: 0.75rem;
+  margin-bottom: 0px;
+}
+
+.productContentIntegrationListWrap {
+  width: 27%;
+  flex-shrink: 0;
+  padding-left: 2rem;
+}
+
+.productContentIntegrationListHeading {
+  color: #B0AFCC;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #E8E8F4;
+  margin-bottom: 2rem;
+}
+
+.productContentIntegrationList {
+  gap: 1.5rem;
+}
+
+.productContentSwap .productContentIntegrationList {
+  gap: 2.125rem;
+}
+
+/* CRM integrations: 3 in the left column, 2 in the right */
+.productContentIntegrationGrid {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  grid-template-rows: repeat(3, auto);
+  grid-auto-flow: column;
+  column-gap: 1rem;
+}
+
+.productContentIntegrationListHeading2 {
+  margin-top: 2.5rem;
+}
+
+/* smaller gap before the hover arrow so "MS Dynamics" + arrow fit the column */
+.productContentIntegrationGrid .productContentIntegrationArrow,
+.productContentIntegrationListHeading2 + .productContentIntegrationList .productContentIntegrationArrow {
+  margin-left: -0.5rem;
+}
+
+/* New tag in the phone menu's integration list */
+.k_dropdown_box_item_title span {
+  border-radius: 28px;
+  border: 0.824px solid #32996f;
+  background: #1aa36b;
+  color: #fff;
+  font-size: 8.235px;
+  font-weight: 600;
+  padding: 1px 5px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.productContentIntegration {
+  text-decoration: none;
+  gap: 1rem;
+}
+
+.productContentIntegrationHeadWrap {
+  gap: 1rem;
+}
+
+.productContentIntegrationIcon {
+  min-width: 1.75rem;
+  width: 1.75rem;
+}
+
+.productContentIntegrationText {
+  color: #0e0d59;
+  font-size: .875rem;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+
+.productContentIntegrationText span {
+  padding: 1px 4px;
+  border-radius: 28px;
+  border: 0.824px solid #32996F;
+  background: #1AA36B;
+  color: #FFF;
+  font-size: 0.5rem;
+  font-weight: 600;
+  margin-left: 0.625rem;
+}
+
+.productContentIntegrationArrow {
+  opacity: 0;
+  transition: all 0.2s ease-in-out;
+}
+
+.productContentIntegration:hover .productContentIntegrationArrow {
+  opacity: 1;
+  transform: translateX(4px);
+}
+
+.productContentIntegrationDesc {
+  color: #3D3C7D;
+  font-size: 12px;
+  margin-top: 2px;
+  margin-bottom: 0px;
+}
+
+/* why klenty  */
+.navWhyKlentyDropdownContainer {
+  max-width: 1294px !important;
+}
+
+.navWhyKlentyDropdownContainerLeft {
+  max-width: 60%;
+  flex: none;
+  padding: 2.5rem 2.75rem 2.5rem 0px;
+}
+
+.aiKlentyCard {
+  padding: 0px;
+  background: none;
+}
+
+.aiKlentyCardVideoWrapper {
+  padding: 1.25rem 1.5rem;
+  border-radius: 6px;
+  background-image: url("../../../assets/images/k-navbar/whyKlenty/aiKlentyVideoBg.webp");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin-bottom: 1.25rem;
+}
+
+.aiKlentyCardVideo {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  box-shadow: 0 15.754px 54.013px 0 rgba(7, 9, 26, 0.74);
+}
+
+.aiKlentyCardHeading {
+  color: #090927;
+  font-weight: 700;
+  letter-spacing: -0.32px;
+  margin-bottom: 4px;
+}
+
+.aiKlentyCardDesc {
+  color: #3D3C7D;
+  font-size: 0.75rem;
+  max-width: 250px;
+  margin-bottom: 0.75rem;
+}
+
+.aiKlentyCardLink {
+  text-decoration: none;
+  color: #504EE4;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1rem;
+  letter-spacing: -0.12px;
+  text-transform: uppercase;
+  gap: 4px;
+  margin-bottom: 0px;
+}
+
+.aiKlentyCardLinkArrow {
+  transition: all 0.2s ease-in-out;
+}
+
+.aiKlentyCardLink:hover .aiKlentyCardLinkArrow {
+  transform: translateX(4px);
+}
+
+.navWhyKlentyDropdownContainerRight {
+  padding: 2.5rem 0px 2.5rem 3rem;
+}
+
+/* comparison */
+.k_fit_dropdown_comparison {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+.navDropdownComparisonWrap {
+  /* 341px in Figma; 364px so "vs [logo] Outreach" + the hover arrow fits two per row */
+  width: 364px;
+  flex-shrink: 0;
+  padding-top: 8px;
+  /* centered under the Compare tab: the navbar script sets --tab-center on hover; the two
+     close columns split the rest, so card centre = (100% + margin) / 2 */
+  margin-left: calc(2 * var(--tab-center, 50%) - 100%);
+}
+
+/* Figma "Compartion nav" > Final > CRM list; same as the Next.js navbar */
+.navDropdownComparison {
+  padding: 12px;
+  border: 1px solid #ECEAF5;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 12px 40px 0 rgba(33, 28, 80, 0.08);
+}
+
+.navDropdownComparisonHeading {
+  color: #3d3c7d;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  line-height: normal;
+  margin-bottom: 8px;
+}
+
+.navDropdownComparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.navDropdownComparisonLink {
+  /* "vs [logo] Name": 8px before the logo, 6px between logo and name */
+  gap: 6px;
+  padding: 5.5px 11.5px;
+  border: 0.5px solid transparent;
+  border-radius: 4px;
+  color: #0e0d59 !important;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none !important;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.navDropdownComparisonLink:hover {
+  border-color: #d6d1eb;
+  background-color: #ede8ff;
+}
+
+.navDropdownComparisonLogo {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border: 0.667px solid #ececef;
+  border-radius: 2.667px;
+  background-color: #fff;
+}
+
+.navDropdownComparisonLogo img {
+  width: 16.5px;
+  height: 16.5px;
+  border-radius: 3.75px;
+}
+
+.navDropdownComparisonVs {
+  flex-shrink: 0;
+  margin-right: 2px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.navDropdownComparisonName {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.navDropdownComparisonArrow {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #504ee4;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.navDropdownComparisonLink:hover .navDropdownComparisonArrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+/* use cases: Figma "Klenty nav · Live design + Use cases" > State=Use cases (528px card, 502px grid);
+   same as the Next.js navbar */
+.navDropdownUseCasesWrap {
+  padding: 8px 20px 40px;
+}
+
+.navDropdownUseCases {
+  max-width: 528px;
+  width: 100%;
+  /* starts where the Products tab starts, kept 20px inside the screen. --prev-tab-left (navbar script)
+     is the Products text here; the Next.js tab box starts 16px before its text, so -16px matches it */
+  margin-left: clamp(0px, calc(var(--prev-tab-left, 0px) - 20px - 16px), calc(100% - 528px));
+  padding: 12px 12px 20px;
+  border: 1px solid #ECEAF5;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 12px 40px 0 rgba(33, 28, 80, 0.08);
+}
+
+.navDropdownUseCasesIntro {
+  color: #5F5B78;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  line-height: 18.85px;
+  margin-bottom: 16px;
+}
+
+.navDropdownUseCasesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+}
+
+/* Figma hover: no box; the title turns SemiBold (0.2s ease-in-out) and the arrow slides in.
+   8px padding outside the item only makes the hover area bigger */
+.navDropdownUseCasesLink {
+  position: relative;
+  gap: 12px;
+  margin: -8px;
+  padding: 8px;
+  font-family: "Poppins", sans-serif;
+  text-decoration: none !important;
+}
+
+.navDropdownUseCasesIcon {
+  display: flex;
+  flex-shrink: 0;
+}
+
+/* 24px on the right keeps the text clear of the hover arrow */
+.navDropdownUseCasesText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-right: 24px;
+}
+
+.navDropdownUseCasesHeading {
+  padding-bottom: 2px;
+  color: #0e0d59;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  transition: font-weight 0.2s ease-in-out;
+}
+
+.navDropdownUseCasesLink:hover .navDropdownUseCasesHeading {
+  font-weight: 600;
+}
+
+.navDropdownUseCasesDesc {
+  color: #3d3c7d;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.navDropdownUseCasesArrow {
+  position: absolute;
+  top: 12.5px;
+  right: 20px;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+/* slides in like the other dropdowns' arrows */
+.navDropdownUseCasesLink:hover .navDropdownUseCasesArrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+/* phone menu use cases: the desktop grid, one per line; side space like the Next.js navbar */
+.k_nav_mobile-links .k_nav_acc_open .navMobileUseCases {
+  padding: 22px 16px 10px;
+}
+
+/* same side space when closed, so the links don't slide left/right while the tab opens and closes */
+.k_nav_mobile-links .k_nav_acc_close .navMobileUseCases {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.navMobileUseCases .navDropdownUseCasesGrid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* the cookie banner (z-index 9999) sits above the purple layer, so put it under the layer
+   (below the navbar's 999) while a desktop dropdown is open */
+body:has(.k_links_wrapper_list li:hover .k_dropdown) .cc-window {
+  z-index: 997;
+}
+
+/* phone menu compare: side space like the Next.js navbar */
+.k_nav_mobile-links .k_nav_acc_open .navMobileCompare {
+  padding: 14px 16px 10px;
+}
+
+/* same side space when closed, so the links don't slide left/right while the tab opens and closes */
+.k_nav_mobile-links .k_nav_acc_close .navMobileCompare {
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* phone menu compare: the desktop logo rows, one per line */
+.navMobileCompare .navDropdownComparisonGrid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* phone menu (this navbar only, .navMobileMenu): same as the Next.js navbar */
+.navMobileOverlay {
+  display: none;
+}
+
+@media only screen and (max-width: 1300px) {
+  /* menu as tall as its tabs (max 85% of the screen), so the purple layer shows below it;
+     it slides open and closed (instead of the old pop-in / instant hide) */
+  .navMobileMenu.k_nav_mobile_container {
+    display: block;
+    height: auto;
+    visibility: hidden;
+    animation: none;
+    transition: visibility 0.3s;
+  }
+
+  .navMobileMenu.k_nav_mobile_container.k_mob_display {
+    visibility: visible;
+  }
+
+  .navMobileMenu .k_nav_mobile-links {
+    height: auto;
+    max-height: 0px;
+    padding-left: 20px;
+    padding-right: 20px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    transition: max-height 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .navMobileMenu.k_mob_display .k_nav_mobile-links {
+    max-height: 85vh;
+  }
+
+  /* tabs open and close with a height animation (the navbar script sets the heights) */
+  .navMobileMenu .k_nav_mobile-links .k_nav_acc_Item .k_nav_acc_Content {
+    float: none;
+    width: 100%;
+    overflow: hidden;
+    transform: none;
+    transition: height 0.3s ease, padding 0.3s ease;
+  }
+
+  .navMobileMenu .k_nav_mobile-links .k_nav_acc_close .k_nav_acc_Content {
+    height: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+
+  /* purple layer under the open menu, like the desktop dropdowns */
+  .navMobileOverlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 998;
+    background-color: rgba(29, 10, 87, 0.7);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+  }
+
+  body.k_stop_scrolling .navMobileOverlay {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  /* the schedx chat widget (z-index 1000 inside it) and the cookie banner (9999) sit above the
+     purple layer, so put them under it (layer is 998) while the menu is open. position + z-index on
+     the widget tag makes everything inside it stack at that level; the widget stays one step under
+     the cookie banner, as it is when the menu is closed */
+  body.k_stop_scrolling schedx-widget {
+    position: relative;
+    z-index: 996;
+  }
+
+  body.k_stop_scrolling .cc-window {
+    z-index: 997;
+  }
+
+  /* the page behind the open menu does not scroll (klentyNavbar.js adds k_stop_scrolling) */
+  html:has(> body.k_stop_scrolling),
+  body.k_stop_scrolling {
+    overflow: hidden;
+  }
+}
+
+/* "Klenty" for screen readers and Google only; the link shows "vs Outreach" */
+.navDropdownComparisonLinkHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* CRM integrations dropdown (same as the Next.js navbar) */
+.navDropdownIntegrationsWrap {
+  width: 21rem;
+  flex-shrink: 0;
+  padding-top: 0.5rem;
+  /* centered under the CRM Integrations tab (see .navDropdownComparisonWrap) */
+  margin-left: calc(2 * var(--tab-center, 50%) - 100%);
+}
+
+.navDropdownIntegrations {
+  padding: 1rem 0.75rem 0.75rem;
+  border: 1px solid #ECEAF5;
+  border-radius: 0.5rem;
+  background-color: #fff;
+  box-shadow: 0 12px 40px 0 rgba(33, 28, 80, 0.08);
+}
+
+.navDropdownIntegrationsDesc {
+  padding: 0 0.75rem;
+  color: #5F5B78;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  margin-bottom: 0.75rem;
+}
+
+.navDropdownIntegrationsLink {
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  color: #0e0d59;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.navDropdownIntegrationsLink:hover {
+  border-color: #D9D0FA;
+  background-color: #EFEBFE;
+  color: #0e0d59;
+  text-decoration: none;
+}
+
+.navDropdownIntegrationsLinkIcon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.navDropdownIntegrationsLinkArrow {
+  margin-left: auto;
+  color: #5C4EE5;
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.navDropdownIntegrationsLink:hover .navDropdownIntegrationsLinkArrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+/* btns  */
+.navbarSignupBtn {
+  width: fit-content;
+  padding: .2rem 1.1rem .2rem 1.975rem !important;
+  letter-spacing: .327px;
+}
+
+.navbarSignupBtn svg {
+  left: 0px !important;
+  margin-left: 0px;
+  top: 0px !important;
+  pointer-events: none;
+}
+
+/* trial = outline button, a little smaller than the demo shimmer button next to it */
+.k_buttons_Cont .navbarTrialBtn {
+  position: relative;
+  width: calc(9.375rem - 4px) !important;
+  height: 2.15rem;
+  margin: 0px;
+  padding: 0px !important;
+  justify-content: center;
+  font-family: "Poppins", sans-serif !important;
+  color: #504ee4;
+  background-color: #fff;
+  transition: background-color 0.3s;
+}
+
+.k_buttons_Cont .navbarTrialBtn:hover {
+  color: #504ee4;
+  background-color: #f5f4ff;
+}
+
+.k_buttons_Cont .navbarTrialBtn svg {
+  position: absolute;
+  top: 50% !important;
+  left: auto !important;
+  right: 0.625rem;
+  margin: -12.5px 0px 0px;
+}
+
+/* mobile menu: one full-width demo button (gradient); text like the Next.js button
+   ("Schedule a Demo", not capitals); sizes per screen width are at the end of this file */
+.k_nav_ctas .navMobileDemoBtn {
+  width: 100%;
+  text-align: center;
+  height: auto !important;
+  text-transform: none !important;
+  letter-spacing: 0.327px !important;
+  border-radius: 6px !important;
+  font-size: 16px !important;
+  line-height: 28px !important;
+  padding: 14px 24px !important;
+}
+
+.k_nav_ctas .navMobileDemoBtn {
+  color: #fff !important;
+  border-color: transparent !important;
+  background: linear-gradient(180deg, #3f1d9e 0%, #5c37d2 55%, #7552e6 100%) !important;
+  box-shadow: inset 0 -8px 10px rgba(255, 255, 255, 0.12) !important;
+}
+/* resources: floating card, centered under the navbar (Figma "Resources Nav", 1028px wide); same as the Next.js navbar */
+.navDropdownResourcesWrap {
+  padding: 0.5rem 20px 2.5rem;
+}
+
+.navDropdownResources {
+  max-width: 1028px;
+  width: 100%;
+  /* centered under the Resources tab (--tab-center from the navbar script), kept 20px inside the screen */
+  margin-left: clamp(0px, calc(var(--tab-center, 50%) - 20px - 514px), calc(100% - 1028px));
+  /* 12px + 1px border = Figma's 13px inset */
+  padding: 12px;
+  border: 1px solid #EDEDED;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 12px 40px 0 rgba(33, 28, 80, 0.08);
+}
+
+.navDropdownResourcesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* hover: tinted box 8px outside the card; 200ms ease-out in, 150ms out */
+.navDropdownResourcesCard {
+  position: relative;
+  display: block;
+  min-width: 0;
+  isolation: isolate;
+  text-decoration: none !important;
+  --in: 0.15s ease;
+}
+
+.navDropdownResourcesCard:hover,
+.navDropdownResourcesCard:focus-within {
+  --in: 0.2s ease-out;
+}
+
+.navDropdownResourcesCard::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  z-index: -1;
+  border: 1px solid #DFDAFA;
+  border-radius: 8px;
+  background: #F5F2FF;
+  box-shadow: 0 2px 12px 0 rgba(11, 4, 20, 0.08);
+  opacity: 0;
+  transition: opacity var(--in);
+}
+
+.navDropdownResourcesCard:hover::before,
+.navDropdownResourcesCard:focus-within::before {
+  opacity: 1;
+}
+
+.navDropdownResourcesCard:focus-visible {
+  outline: 2px solid #8558FF;
+  outline-offset: 10px;
+  border-radius: 8px;
+}
+
+.navDropdownResourcesThumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 232 / 135;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #F4F2FF;
+  transition: transform var(--in), box-shadow var(--in);
+}
+
+.navDropdownResourcesThumbImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--in);
+}
+
+.navDropdownResourcesCard:hover .navDropdownResourcesThumb,
+.navDropdownResourcesCard:focus-within .navDropdownResourcesThumb {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -6px rgba(109, 91, 245, 0.22);
+}
+
+.navDropdownResourcesCard:hover .navDropdownResourcesThumbImg,
+.navDropdownResourcesCard:focus-within .navDropdownResourcesThumbImg {
+  transform: scale(1.05);
+}
+
+.navDropdownResourcesCardHeading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 4px 4px;
+  color: #0D144A;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  transition: color var(--in);
+}
+
+.navDropdownResourcesCard:hover .navDropdownResourcesCardHeading,
+.navDropdownResourcesCard:focus-within .navDropdownResourcesCardHeading {
+  color: #5C31EC;
+}
+
+.navDropdownResourcesCardTag {
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #0AA30A;
+  color: #fff;
+  font-family: "Geist", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: normal;
+}
+
+/* arrow slides in 4px from the left on hover */
+.navDropdownResourcesCardArrow {
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity var(--in), transform var(--in);
+}
+
+.navDropdownResourcesCard:hover .navDropdownResourcesCardArrow,
+.navDropdownResourcesCard:focus-within .navDropdownResourcesCardArrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.navDropdownResourcesCardDesc {
+  max-width: 100%;
+  margin: 0 4px;
+  color: #3D3C7D;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+/* bottom row under a line */
+.navDropdownResourcesFoot {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid #ECECEF;
+}
+
+.navDropdownResourcesAllLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #504EE4 !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  text-decoration: none !important;
+}
+
+.navDropdownResourcesAllLink svg {
+  transition: transform 0.2s ease-out;
+}
+
+.navDropdownResourcesAllLink:hover svg {
+  transform: translateX(3px);
+}
+
+/* phone menu: icon + name rows, All Resources under a line; same as the Next.js navbar */
+.navMobileResourcesItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0.625rem 0;
+  color: #0e0d59 !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: normal;
+  text-decoration: none !important;
+}
+
+.navMobileResourcesItemIcon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+}
+
+.navMobileResourcesAll {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  padding-top: 16px;
+  border-top: 1px solid #ECECEF;
+  color: #504EE4 !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  text-decoration: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navDropdownResourcesCard::before,
+  .navDropdownResourcesThumb,
+  .navDropdownResourcesThumbImg,
+  .navDropdownResourcesCardHeading,
+  .navDropdownResourcesCardArrow,
+  .navDropdownResourcesAllLink svg {
+    transition: none;
+  }
+}
+
+/* phone + tablet top bar and menu demo button = the Next.js navbar: 20px from the screen edges,
+   logo 7.625rem wide and 0.6rem above/below it, demo button text 1rem; written in px for each
+   Next.js html size (16 / 14 / 12 / 10px), because EJS pages set their own html font size */
+@media only screen and (max-width: 1300px) {
+  .k_navbar .k_container {
+    padding: 9.6px 20px !important;
+  }
+
+  .k_navbar .k_logo_wrapper img {
+    display: block;
+    width: 122px;
+    height: auto;
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .k_navbar .k_container {
+    padding: 8.4px 20px !important;
+  }
+
+  .k_navbar .k_logo_wrapper img {
+    width: 106.75px;
+  }
+
+  .k_nav_ctas .navMobileDemoBtn {
+    font-size: 14px !important;
+    line-height: 24.5px !important;
+    padding: 12.25px 21px !important;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .k_navbar .k_container {
+    padding: 7.2px 20px !important;
+  }
+
+  .k_navbar .k_logo_wrapper img {
+    width: 91.5px;
+  }
+
+  .k_nav_ctas .navMobileDemoBtn {
+    font-size: 12px !important;
+    line-height: 21px !important;
+    padding: 10.5px 18px !important;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .k_navbar .k_container {
+    padding: 6px 20px !important;
+  }
+
+  .k_navbar .k_logo_wrapper img {
+    width: 76.25px;
+  }
+
+  .k_nav_ctas .navMobileDemoBtn {
+    font-size: 10px !important;
+    line-height: 17.5px !important;
+    padding: 8.75px 15px !important;
+  }
+}
+
+/* desktop bar = the Next.js navbar: 20px from the screen edges (was 1rem), same 1344px content width */
+@media only screen and (min-width: 1301px) {
+  .k_navbar .k_container {
+    max-width: 1384px;
+    padding: 0px 20px;
+  }
+}
+
+/* seasonal Christmas logo (k_logo_xmas): the cap adds 7.28 viewBox units on the left and 6.43 on top
+   (viewBox -7.28 -6.43 130.28 43.43 vs the plain 0 0 123 37); widen and pull it up/left by that much
+   at each logo width above, so the mark and wordmark stay where the plain logo puts them */
+.k_navbar .k_logo_wrapper img.k_logo_xmas {
+  display: block;
+  height: auto;
+  width: 129.22px;
+  margin: -6.38px 0 0 -7.22px;
+}
+
+@media only screen and (max-width: 992px) {
+  .k_navbar .k_logo_wrapper img.k_logo_xmas {
+    width: 113.07px;
+    margin: -5.58px 0 0 -6.32px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .k_navbar .k_logo_wrapper img.k_logo_xmas {
+    width: 96.92px;
+    margin: -4.78px 0 0 -5.42px;
+  }
+}
+
+@media only screen and (max-width: 320px) {
+  .k_navbar .k_logo_wrapper img.k_logo_xmas {
+    width: 80.76px;
+    margin: -3.99px 0 0 -4.51px;
+  }
+}

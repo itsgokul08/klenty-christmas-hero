@@ -1,0 +1,542 @@
+/* One-card demo popup (partials/requestDemoUI.ejs), same as the Next.js
+   site's components/demoPopup/demoPopup.module.css. Every text sets its own
+   margin and line height, so page and Bootstrap styles don't change it. */
+/* `background`, not background-color: the Call IQ and Schedule IQ navbar
+   styles put a gradient on .k-signup-wrapper */
+.k-signup-wrapper.kdp-overlay {
+  display: flex;
+  padding: 20px;
+  overflow-y: auto;
+  backdrop-filter: blur(20px);
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.kdp-card {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  min-height: 588px;
+  margin: auto;
+  font-family: "Geist", sans-serif;
+  text-align: left;
+  background: #ffffff;
+  border: 1px solid #e6e3f7;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.kdp-card p {
+  margin: 0;
+}
+
+.kdp-hidden {
+  display: none !important;
+}
+
+/* on the logo's row of the right panel */
+.kdp-close {
+  position: absolute;
+  top: 44px;
+  right: 44px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 39px;
+  height: 39px;
+  padding: 0;
+  /* !important: the dialer and Call IQ navbar styles give every .ks-close a
+     dark border with !important on phones */
+  border: none !important;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+}
+
+.kdp-close svg {
+  transition: transform 0.3s;
+}
+
+.kdp-close:hover svg {
+  transform: rotate(90deg);
+}
+
+/* both sides shrink together on screens narrower than the card */
+.kdp-left {
+  display: flex;
+  flex: 1 1 620px;
+  flex-direction: column;
+  min-width: 0;
+  padding: 44px;
+  overflow: hidden;
+  transition: flex-basis 0.45s ease;
+}
+
+.kdp-card-calendar .kdp-left {
+  padding: 22px 0 28px;
+}
+
+.kdp-card .kdp-pill {
+  width: fit-content;
+  margin-bottom: 24px;
+  padding: 6px 14px;
+  border-radius: 170px;
+  background: #eee8ff;
+  color: #504ee4;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.kdp-card .kdp-headline {
+  margin-bottom: 42px;
+  color: #0b0b10;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 58px;
+  letter-spacing: -2.4px;
+}
+
+.kdp-input-group {
+  margin-bottom: 16px;
+}
+
+.kdp-label {
+  display: block;
+  margin: 0 0 9px;
+  color: #230d59;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 18px;
+}
+
+.kdp-label span {
+  color: #ef3621;
+}
+
+.kdp-input {
+  display: block;
+  width: 100%;
+  height: 52px;
+  padding: 0 18px;
+  color: #0b0b10;
+  font-family: inherit;
+  font-size: 15px;
+  background: #ffffff;
+  border: 1px solid #e0daf5;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.15s ease-in-out;
+}
+
+.kdp-input::placeholder {
+  color: #aca2c2;
+}
+
+.kdp-input:focus {
+  border-color: #7b50eb;
+}
+
+.kdp-card .ks-error {
+  display: none;
+  padding-top: 7px;
+  color: #fc1112;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.kdp-card .ks-error.ks-display {
+  display: block;
+}
+
+/* the site's purple demo button (Next.js primaryBtn) */
+.kdp-submit {
+  display: block;
+  width: 100%;
+  height: 54px;
+  padding: 0 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #3f1d9e 0%, #5c37d2 55%, #7552e6 100%);
+  box-shadow: inset 0 -8px 10px rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.327px;
+  /* shown in capitals like the design's "GET STARTED"; the text itself stays
+     the old "Choose a convenient time" */
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.kdp-submit:hover {
+  box-shadow: inset 0 -8px 10px rgba(255, 255, 255, 0.18), 0 4px 10px rgba(92, 55, 210, 0.25);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.kdp-submit:active {
+  box-shadow: inset 0 -8px 10px rgba(255, 255, 255, 0.12);
+  transform: scale(0.98);
+}
+
+.kdp-card .kdp-booking-for {
+  margin: 0 27px 2px;
+  color: #5b5a8c;
+  font-size: 13px;
+  line-height: 17px;
+  word-break: break-all;
+}
+
+.kdp-booking-for span {
+  color: #0e0d59;
+  font-weight: 500;
+}
+
+/* Drawn at 90%: Cal.com still lays out at desktop width (slots beside the
+   month, not below it) but takes less room. */
+.kdp-calendar-pane {
+  width: 100%;
+  min-height: 560px;
+  overflow: auto;
+  zoom: 0.9;
+}
+
+.kdp-form-pane {
+  margin-top: auto;
+}
+
+.kdp-progress {
+  margin-top: auto;
+  padding-top: 50px;
+}
+
+.kdp-card-calendar .kdp-progress {
+  padding: 24px 27px 0;
+}
+
+.kdp-progress-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 7px;
+}
+
+/* the site's outline button (Next.js secoundryBtn) in the "2 OF 2" label's
+   color, as a small pill; only on the calendar step */
+.kdp-back {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px 6px 12px;
+  border: 1px solid #706f9e;
+  border-radius: 999px;
+  background: transparent;
+  color: #706f9e;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.327px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.kdp-card-calendar .kdp-back {
+  display: inline-flex;
+}
+
+/* the arrow nudges left on hover */
+.kdp-back svg {
+  transition: transform 0.3s;
+}
+
+.kdp-back:hover svg {
+  transform: translateX(-3px);
+}
+
+.kdp-card .kdp-progress-label {
+  margin-left: auto;
+  color: #706f9e;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+}
+
+.kdp-step2,
+.kdp-card-calendar .kdp-step1 {
+  display: none;
+}
+
+.kdp-card-calendar .kdp-step2 {
+  display: inline;
+}
+
+/* one segment per step; a segment fills from the left when its step starts */
+.kdp-progress-track {
+  display: flex;
+  gap: 6px;
+}
+
+.kdp-segment {
+  flex: 1;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(#7b50eb, #7b50eb) left / 0% 100% no-repeat, #f2eafb;
+  transition: background-size 0.4s ease;
+}
+
+.kdp-segment-done,
+.kdp-card-calendar .kdp-segment {
+  background-size: 100% 100%;
+}
+
+.kdp-slide-out {
+  animation: kdpSlideOut 0.3s ease-in forwards;
+}
+
+.kdp-calendar-step {
+  animation: kdpSlideIn 0.4s ease-out;
+}
+
+.kdp-slide-back {
+  animation: kdpSlideBack 0.4s ease-out;
+}
+
+@keyframes kdpSlideOut {
+  to {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+}
+
+@keyframes kdpSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+}
+
+@keyframes kdpSlideBack {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+}
+
+/* Keep a near-zero animation: the form's animationend moves to the calendar. */
+@media (prefers-reduced-motion: reduce) {
+  .kdp-slide-out,
+  .kdp-calendar-step,
+  .kdp-slide-back {
+    animation-duration: 0.01ms;
+  }
+}
+
+.kdp-right {
+  display: flex;
+  flex: 1 1 578px;
+  flex-direction: column;
+  padding: 44px;
+  background: #eee8ff;
+  transition: flex-basis 0.45s ease;
+}
+
+/* Narrower once the calendar is in. Cal.com caps its calendar at ~720px and
+   switches to its phone layout below ~768px, so the left side is sized to
+   780px at 90% (702px): just above that switch, with Cal.com's own side
+   margin as the padding. Less side padding keeps the heading on two lines. */
+@media (min-width: 851px) {
+  .kdp-card-calendar .kdp-left {
+    flex-basis: 702px;
+  }
+
+  .kdp-card-calendar .kdp-right {
+    flex-basis: 496px;
+    padding: 44px 36px;
+  }
+
+  .kdp-card-calendar .kdp-close {
+    right: 36px;
+  }
+}
+
+/* Too narrow for both sides: the calendar needs its 702px, so step 2 shows
+   only the calendar, with the close button over it as on phones. */
+@media (min-width: 851px) and (max-width: 1239px) {
+  .kdp-card-calendar {
+    max-width: 704px;
+  }
+
+  .kdp-card-calendar .kdp-right {
+    display: none;
+  }
+
+  .kdp-card-calendar .kdp-close {
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    background: #eee8ff;
+  }
+
+  .kdp-card-calendar .kdp-booking-for {
+    margin-right: 60px;
+  }
+}
+
+/* centred on the close button's 39px row */
+.kdp-logo {
+  align-self: flex-start;
+  width: auto;
+  height: 31.74px;
+  margin: 3.66px 0 32.66px;
+}
+
+.kdp-card .kdp-right-heading {
+  max-width: 421px;
+  margin-bottom: 30px;
+  color: #0e0d59;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 31px;
+  letter-spacing: -0.48px;
+}
+
+.kdp-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin: 0 0 28px;
+  padding-left: 0;
+  list-style: none;
+}
+
+.kdp-benefit {
+  display: flex;
+  gap: 10px;
+  color: #3b3a76;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: -0.09px;
+  list-style: none;
+}
+
+.kdp-benefit svg {
+  flex-shrink: 0;
+}
+
+.kdp-rating {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid #d6d2f2;
+  text-align: right;
+}
+
+.kdp-card .kdp-rating-text {
+  margin-bottom: 12px;
+  color: #0e0d59;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.kdp-rating-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.kdp-g2 {
+  display: block;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+}
+
+.kdp-stars {
+  display: flex;
+  gap: 4.74px;
+  margin-right: 11px;
+}
+
+.kdp-rating-score {
+  color: #5b5a8c;
+  font-size: 13px;
+  line-height: 17px;
+}
+
+@media only screen and (max-width: 850px) {
+  .kdp-card {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  /* the white panel is on top here, so the close button needs a fill */
+  .kdp-close {
+    top: 16px;
+    right: 16px;
+    width: 32px;
+    height: 32px;
+    background: #eee8ff;
+  }
+
+  .kdp-left {
+    flex: none;
+    padding: 28px 20px;
+  }
+
+  .kdp-card-calendar .kdp-left {
+    padding: 24px 0 28px;
+  }
+
+  .kdp-card .kdp-pill {
+    font-size: 13px;
+  }
+
+  .kdp-card .kdp-headline {
+    margin-bottom: 24px;
+    font-size: 36px;
+    line-height: 46px;
+    letter-spacing: -1.8px;
+  }
+
+  .kdp-calendar-pane {
+    min-height: 400px;
+    zoom: 1;
+  }
+
+  /* right margin clears the close button */
+  .kdp-card .kdp-booking-for {
+    margin: 0 60px 12px 20px;
+  }
+
+  .kdp-progress {
+    padding-top: 28px;
+  }
+
+  .kdp-card-calendar .kdp-progress {
+    padding: 24px 20px 0;
+  }
+
+  .kdp-right {
+    flex: none;
+    padding: 28px 20px;
+  }
+
+  .kdp-card .kdp-right-heading {
+    font-size: 20px;
+    line-height: 27px;
+    letter-spacing: -0.4px;
+  }
+
+  .kdp-benefits {
+    margin-bottom: 0;
+  }
+
+  .kdp-rating {
+    display: none;
+  }
+}
