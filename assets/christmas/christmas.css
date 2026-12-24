@@ -196,11 +196,7 @@ footer.footerWrap::after {
 
 /* ===== Add to the end of assets/christmas/christmas.css ===== */
 
-/* 1. Hero picture: the new image has its own snow, and no circle behind the woman */
-.heroSectionRight .xm-moon,
-.heroSectionRight .xm-cap { display: none !important; }
-
-/* 2. Candy-stripe CTAs: the slanted stripes glide while hovering.
+/* 1. Candy-stripe CTAs: the slanted stripes glide while hovering.
       One stripe pair is 30px, so moving by 30px loops with no visible jump.
       The animation is paused, not removed, so the stripes stop where they are when the mouse leaves. */
 @property --xm-slide { syntax: "<length>"; inherits: true; initial-value: 0px; }
@@ -217,7 +213,7 @@ footer.footerWrap::after {
 .xm-candy:hover, .xm-candy:focus-visible { animation-play-state: running; }
 @media (prefers-reduced-motion: reduce) { .xm-candy { animation: none; } }
 
-/* 3. G2 review badge: thin snow on top, a small holly sprig, and a soft glint over the stars every 7 seconds.
+/* 2. G2 review badge: thin snow on top, a small holly sprig, and a soft glint over the stars every 7 seconds.
       The G2 logo, the stars and the text are not changed. */
 .heroSectionG2Review { position: relative; background: #fdeed3; border-color: transparent; }
 .heroSectionG2Review::before {
